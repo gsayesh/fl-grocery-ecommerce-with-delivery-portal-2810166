@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Rider portal — Notun Haat</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2a131b">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=Hind+Siliguri:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body class="riderpage">
+<div class="app" id="app">
+  <header id="head"></header>
+  <div id="view"></div>
+  <nav class="tabbar" id="tabs" aria-label="Rider sections"></nav>
+  <section class="sheetview" id="sheet" aria-hidden="true"></section>
+  <div class="sticky-cta" id="cta"></div>
+</div>
+<div class="modal" id="confirm" role="dialog" aria-modal="true" aria-label="Confirm delivery"><div class="sheet narrow" id="confirmSheet"></div></div>
+<script src="data/seed.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/rider.js" defer></script>
+</body>
+</html>
